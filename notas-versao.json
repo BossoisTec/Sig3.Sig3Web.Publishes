@@ -13,6 +13,16 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.17",
+      "data": "2026-12-01",
+      "mudancas": [
+        { "tipo": "correcao", "o_que": "Quando o servidor não consegue chegar ao banco pela internet (falha de DNS ou de conexão), a busca de boletos pagos e a emissão pelo C6, Cora, Cresol e Sicredi passam a dizer que é a internet do servidor e para tentar de novo. Antes a mensagem mandava conferir o certificado, que não era o problema.", "onde": "Financeiro > Caixa e Bancos > Retorno de cobrança" },
+        { "tipo": "correcao", "o_que": "As informações complementares da NF-e voltam a aceitar texto longo, até 5.000 caracteres (o limite da SEFAZ), como no Delphi. Antes a caixa parava em 500 e a gravação cortava o resto sem avisar, inclusive o texto montado pelo sistema na devolução e na nota complementar. Abaixo da caixa aparece quantos caracteres já foram usados.", "onde": "Emissões > NF-e > Informações complementares" },
+        { "tipo": "novidade", "o_que": "Novo leiaute de DANFE no padrão da NT 2026.010, com o quadro do IBS, da CBS e do Imposto Seletivo e esses tributos item a item, além do FCP, do DIFAL e do ICMS monofásico. É opcional: escolha \"DANFE NT 2026.010 (IBS CBS)\" em Configurações Gerais > Leiaute dos documentos > DANFE (NF-e); sem escolher, o DANFE continua o de sempre. Os valores do IBS/CBS saem do XML autorizado, então o espelho (nota ainda não transmitida) mostra esse quadro em branco.", "onde": "Emissões > NF-e > DANFE" },
+        { "tipo": "correcao", "o_que": "Produto com código de benefício fiscal fora do padrão da SEFAZ (como o \"0\" que o cadastro antigo grava para \"sem benefício\") não trava mais a nota em \"Em espera\", sem aviso. O código inválido deixa de ir no XML e a nota segue para a SEFAZ; onde o benefício for obrigatório, a rejeição aparece com o motivo.", "onde": "Emissões > NFC-e e NF-e" }
+      ]
+    },
+    {
       "numero": "1.3.16",
       "data": "2026-11-26",
       "mudancas": [
