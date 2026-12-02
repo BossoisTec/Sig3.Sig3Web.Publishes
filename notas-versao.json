@@ -13,6 +13,17 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.18",
+      "data": "2026-12-02",
+      "mudancas": [
+        { "tipo": "correcao", "o_que": "Comissão Equipes: cada equipe passa a ganhar o percentual do coletivo sobre o coletivo de todas as equipes, como o Tit.Recebido Sócios do Delphi. Antes o coletivo ia somando de uma equipe para a outra e só a última batia com o Delphi; em novembro de 2026 a primeira equipe saía mais de R$ 2.000 abaixo.", "onde": "Relatórios > Financeiro > Comissão Equipes" },
+        { "tipo": "novidade", "o_que": "Cadastro de Contadores, igual à tela do Delphi. O contador de código 1 é o contador da empresa que vai no registro 0100 do SPED Fiscal, e a tela avisa o que falta nele (CPF, CRC, e-mail, município) para o arquivo sair válido.", "onde": "Cadastros › Fiscal › Contadores" },
+        { "tipo": "novidade", "o_que": "Filial ganha o campo Atividade (SPED), o indicador de atividade do registro 0000 do SPED. Fica em branco até alguém escolher.", "onde": "Cadastros › Empresa › Filiais › Fiscal" },
+        { "tipo": "novidade", "o_que": "CFOP ganha a Conta padrão, a mesma do Delphi, e mostra ao lado a conta contábil (COD_CTA) que o SPED usa para os itens e o inventário.", "onde": "Cadastros › Fiscal › CFOP" },
+        { "tipo": "novidade", "o_que": "Importar NF-e e NFC-e emitidas em outro sistema: o XML autorizado entra como nota finalizada, baixa o estoque e cadastra o cliente que faltar, como o Leitor XML do Delphi. O XML do cancelamento, junto ou depois, cancela a nota importada e devolve o estoque.", "onde": "DF-e Emitidas › Importar › NF-e/NFC-e de outro sistema" }
+      ]
+    },
+    {
       "numero": "1.3.17",
       "data": "2026-12-01",
       "mudancas": [
