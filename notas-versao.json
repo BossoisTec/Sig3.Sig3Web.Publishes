@@ -13,6 +13,16 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.19",
+      "data": "2026-12-04",
+      "mudancas": [
+        { "tipo": "novidade", "o_que": "Dois modelos novos de etiqueta de joia: o de rabicho com código e preço só na metade da primeira face, em letra menor, e um de 30 x 15 mm, 4 por linha, com código e preço na metade esquerda de cada etiqueta (a outra metade dobra na joia).", "onde": "Estoque > Etiquetas de produto" },
+        { "tipo": "novidade", "o_que": "Novo modelo de etiqueta igual ao PrEtiqSol do Delphi: térmica de 2 colunas com descrição, código de barras, preço e tamanho (TAM. com a referência do produto).", "onde": "Estoque > Etiquetas de produto" },
+        { "tipo": "novidade", "o_que": "Com o contas a receber pelo pedido e a geração automática ligada, os pedidos passam a gerar os títulos sozinhos, como as notas, inclusive os feitos no Delphi (da data da geração automática em diante). Se alguém excluir os títulos de um pedido, a geração automática não os refaz; dá para gerar de novo pela tela Geração de títulos.", "onde": "Financeiro › Geração de títulos" },
+        { "tipo": "novidade", "o_que": "Nova opção (vem desligada): nota cancelada, no SIG3 ou no Delphi, cancela o pedido que ela faturou e exclui o contas a receber em aberto que o pedido gerou. Se algum título do pedido já tiver baixa, o pedido não é cancelado.", "onde": "Configurações › FinanceiroWeb › Gera CR do Pedido" }
+      ]
+    },
+    {
       "numero": "1.3.18",
       "data": "2026-12-02",
       "mudancas": [
