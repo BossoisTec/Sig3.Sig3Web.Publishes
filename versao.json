@@ -1,12 +1,12 @@
 {
-    "versao":  "1.3.20",
-    "arquivo":  "https://github.com/BossoisTec/Sig3.Sig3Web.Publishes/releases/download/v1.3.20/sig3-1.3.20.zip",
-    "tamanho_bytes":  111408800,
-    "sha256":  "cd838d6086c79eb23db8326103a6ee3f735c5b562b2167da1d412cc502baece0",
-    "assinatura":  "102g0xlCVy+hhM3OjV+GsQ6dW914E47VMUYqePhREoliilMgCZxIMqKK4p/Mrj60tS6DFLeykB4PxfqOaF5C7R4aHtPuRg/AlCRqbIfPBiNHbb6GlEMGiGHIESOjxBmdSMAsRQhQDa5/CXbhf7im2rzPUwb6HdVEEyXzv340aOxjop9yKUca4W4N6b4DAsAs+LzBf3DM+k4RufdIwU+vroooV2JsMQj8Hkv9vPG7GpqPoheArnFrjI2UVbyL7fy5LfpWuAocU5yB9gDCUiHbXW/QfJVR1tQRpbNbemBFrJUGfy89m00sgSUZE74vPhBMvKmYmflhKgy2mJ542j5yJrg8IBfGA23DmBVpW+HmGRzuVgsXzmXxynD48tgrF4Kii/ruxV8oNsExM3VjnAsK/R01wGK2gpVFBCzgmyVprXjRGmHw+4K/3RpAQ1Uu6tZECv3lCmLvvNSqyEVf0wseS+qYsIMJn+Mn5nIElBEtNKT716iQ7sVH3fKppfuWvqlP",
-    "data":  "2026-12-08",
+    "versao":  "1.3.21",
+    "arquivo":  "https://github.com/BossoisTec/Sig3.Sig3Web.Publishes/releases/download/v1.3.21/sig3-1.3.21.zip",
+    "tamanho_bytes":  111479326,
+    "sha256":  "9cad1cde8cbd022f78e0efef812a0eb457534cca828d859bf11b1d17e75ba439",
+    "assinatura":  "Y2IBKptP/f1NiWTGXwL/tdgNJpvzOdKLp75qapv+GtrqYp5pntZudlBqYHkSqHoAWg3RhPa7VhLm73wcq/klHjr8Ub9WtZ04ShriosIAnlE579pez9s8E8QgFW7AoayUCCYF7M9EZel72+HrnB6uX9Rlrspf2FzYVKYhC2o0KI7oNYSEyLqTF16awevES7acpbAho8b4NtnWz+O64Rw0IEfCuOweH1LccRbvreh/hfYMAT414KbRwhPuFWFK2xQahMs2mvPKS1Jjh3Sa2dbbBcDxO2WfaMRMrRXjSIWdZNYqLeBmaoYN8U81DEk2pD9N26ecqYilDh61VIp/XQOmxaEB5bcFtkmVla4ecr2J5FA30FwgWq1kTmDEJnNZrMOPqT1TQv1p9ke5/6YYpIyskWpouvkeJ8L9nAZvNNOaQEe55HWz/mpdA0j4Tv+1HDb66NnXw0t8LzIxoWGUDJKsqaZNtgZM8AzpTKBoPyFnGK2Sq0Kz3dAOqiW4Je3bfKpl",
+    "data":  "2026-12-09",
     "exige_banco":  [
 
                     ],
-    "assinatura_manifesto":  "YkCClZ0Mw26JtFRqwnH3nfhiQaPkZmfvAwzkNuHUK8ErwvNCN0VwJuD+xKfK+oRCipm3CDc7VdNQsRgtP68mnLbb1qsxKODpzyhqFWCwk7YIK5D0BRcewdTcZN/D06+/kzns4sP0F/p3MRRFm8R0v7nS2pxvQ7n4rbIsQOqMyLXQftrcwGcQJvYF7XtADDTmrdc26Y0wdZxp4sgsfPJCa09Y21PPjXYGilds87fL2dksHFcL+dj+IQMZu0x84D2AYy7CaPWQaWL29IwKXKhksZE6sY+1VCfG7uJNoDYwxVL0lrMAac/RbvKKno76trLfgyn1DaquN5qqyObc8mtmZV0nV7IZ6mIdAfS2thv0/ePALem5ivGUINXg4anKLcWy4payx+uKga537Mzn7hJG0dKOgZyAvuSjN+pRweSr0l0UyxPSjzAudd6XPxjIgh00ZbED9l6UTxAQ3nfOT7/dlDb6+PkauHDeB0zaRnKUUu/MfH7GDSxbE1jiRKf4Qfke"
+    "assinatura_manifesto":  "YrNt8dBUZDrBUYlBXchCNhJL6vvoVEhrs1CgV2/dL9azl4wv5tdYvEhAUSbHPpwzWSuxqY3c0JbWu+wV02NxeV9OBwREBxEfiT30GQ0IgoHvNDH74NQIFauWgVQWYARdDKuN1cXC0db+IRBnC5/fx/rwya9OG3TqF3WHcRCr6v6kBq5SQ770U4NhxHJBcnQLIiEQWk2vDnhnKUWWCNiHxq/bEbk1WMKNvNTgnEZgkDu9S7/pXYsK78m85Y65bTbmBebT719sCmLToo1hGmXJ2t4+DQO0E0AsNx0uWwyTvIX888IDbd6RhJ+BO2Sa9iwmKEu4eMbYNsFQ83PxhmYq2FqUhkFAHq7dQhcguGwCb04c53pgfH8veqfcP4/Mh+gGomNR5IR04pDBtV6zW27M9xYAJRp9mqj6r1H1jtXSA1ON1HthOD/BYGkgzZ/FBLPw02iDIzMwoYne3GhNFwyN3H01IsJmfrYjg6zkGTKCm5pwIvO9P7mpGIAF0yaopYL9"
 }

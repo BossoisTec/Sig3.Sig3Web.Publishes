@@ -13,6 +13,18 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.21",
+      "data": "2026-12-09",
+      "mudancas": [
+        { "tipo": "novidade", "o_que": "Rastreio do produtor: ligue cada item da nota de venda à compra de onde ele saiu. A nota ligada vai sozinha para o site, onde qualquer pessoa digita a chave (ou lê o código de barras do DANFE) e vê o produtor de cada produto, sem preço nem comprador. A tela também mostra o caminho inverso: para quem foi vendida a mercadoria de um produtor. Item que veio de mais de um produtor pode ser dividido, com a quantidade de cada um.", "onde": "Estoque › Rastreio do produtor; Integrações › Rastreio no site" },
+        { "tipo": "melhoria", "o_que": "No controle de grade, além do código de barras, dá para informar a referência de cada variação. Em branco, a variação continua com a referência do produto base.", "onde": "Compras > Lançar Nota > Controle de grade" },
+        { "tipo": "correcao", "o_que": "O botão do controle de grade não some mais depois de salvar as variações; antes só voltava ao reabrir a nota.", "onde": "Compras > Lançar Nota > Controle de grade" },
+        { "tipo": "correcao", "o_que": "A grade não aceita mais, numa variação nova, o código de barras que já é do produto de origem.", "onde": "Compras > Lançar Nota > Controle de grade" },
+        { "tipo": "melhoria", "o_que": "Antes de criar uma variação com o nome de um produto que já existe, a grade pergunta se é para usar o existente ou criar outro.", "onde": "Compras > Lançar Nota > Controle de grade" },
+        { "tipo": "melhoria", "o_que": "Na lista de produtos da nota, as variações de uma grade aparecem agrupadas, com fundo diferente e setinha para abrir e fechar, como na Consulta de Estoque. O botão do controle de grade fica só na primeira linha do grupo.", "onde": "Compras > Lançar Nota" }
+      ]
+    },
+    {
       "numero": "1.3.20",
       "data": "2026-12-08",
       "mudancas": [
