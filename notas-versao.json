@@ -13,6 +13,21 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.22",
+      "data": "2026-12-11",
+      "mudancas": [
+        { "tipo": "melhoria", "o_que": "Já dá para escolher as fotos do produto na hora de cadastrar, sem precisar gravar antes. As fotos são gravadas junto com o produto, também no cadastro de produto aberto dentro do Lançar Nota.", "onde": "Cadastros > Produtos e Compras > Lançar Nota" },
+        { "tipo": "melhoria", "o_que": "O controle de grade agora aparece também ao editar uma nota já lançada, e junta todos os tamanhos da mesma grade que estão na nota para você redistribuir as quantidades.", "onde": "Compras > Lançar Nota" },
+        { "tipo": "novidade", "o_que": "Ao cadastrar um produto com controle de grade, o sistema já abre a janela de variações (também no botão \"Criar variações\"): escolha um modelo ou digite as cores e tamanhos e o sistema cria um produto para cada combinação, com estoque zero.", "onde": "Cadastros > Produtos" },
+        { "tipo": "novidade", "o_que": "Na nota de XML, a quantidade que entra no estoque pode ser digitada à mão, para mais ou para menos (a nota veio 10 e chegaram 9). O total do item não muda, só o valor unitário. Trocar o fator de conversão volta a quantidade para o cálculo.", "onde": "Compras > Lançar Nota > Dados do item" },
+        { "tipo": "correcao", "o_que": "Selecionar um produto não dá mais o erro \"conversion error from string\" quando existe um subgrupo sem grupo no cadastro.", "onde": "Estoque > Consulta de Estoque" },
+        { "tipo": "melhoria", "o_que": "Ao desmarcar \"Não controla estoque\", o sistema mostra como o estoque vai ficar e, ao gravar, recalcula o saldo pelas notas de entrada e saída já lançadas. Antes, excluir ou reabrir uma nota antiga podia deixar o estoque negativo.", "onde": "Cadastros > Produtos" },
+        { "tipo": "novidade", "o_que": "Rastreio do produtor: lote do produtor por item da nota de compra (o lançado na entrada da nota continua valendo), que vai junto para o site; impressão da placa do balcão e da etiqueta do estoque; e registro de quem ligou, trocou ou desfez cada ligação no log de auditoria. Se a nota de compra for excluída depois, a venda continua com o produtor, a data e o lote.", "onde": "Estoque › Rastreio do produtor, aba Lote e placas" },
+        { "tipo": "correcao", "o_que": "A NFC-e com o transporte gravado como frete por conta do destinatário (\"O MESMO\") voltava rejeitada com \"753 - NFC-e com Frete\". Agora a NFC-e sai sempre como \"sem frete\", que é o único jeito que a SEFAZ aceita.", "onde": "Emissão de NFC-e" },
+        { "tipo": "melhoria", "o_que": "Uma nota de um mês anterior que foi enviada e ficou sem resposta é conferida na SEFAZ antes de ser reenviada: se ela já tinha sido autorizada, o sistema grava o protocolo em vez de mandar de novo com outra chave, o que voltava \"539 - Duplicidade\". Se a autorização encontrada é de antes de a nota existir, é outro documento com o mesmo número, e a nota não é ligada a ele.", "onde": "Emissão de NF-e e NFC-e › DF-e Emitidas" }
+      ]
+    },
+    {
       "numero": "1.3.21",
       "data": "2026-12-09",
       "mudancas": [
