@@ -13,6 +13,15 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.24",
+      "data": "2026-12-11",
+      "mudancas": [
+        { "tipo": "melhoria", "o_que": "O filtro de período agora fica no canto direito do cabeçalho, como nas outras telas, e não mais no meio.", "onde": "Financeiro › Cheques › Impressão de Cheques" },
+        { "tipo": "melhoria", "o_que": "As tabelas de itens e de lotes ficam no mesmo visual das demais tabelas do sistema (cabeçalho, bordas e cores das células travadas).", "onde": "Correção de nota fiscal e Estoque › Rastreio do produtor" },
+        { "tipo": "melhoria", "o_que": "Atualização de segurança de um componente usado na comunicação das notas fiscais. Nada muda no uso.", "onde": "Notas fiscais" }
+      ]
+    },
+    {
       "numero": "1.3.23",
       "data": "2026-12-11",
       "mudancas": [
