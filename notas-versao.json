@@ -13,6 +13,27 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.25",
+      "data": "2026-12-17",
+      "mudancas": [
+        { "tipo": "melhoria", "o_que": "O documento interno e o romaneio passam a mostrar o frete numa linha própria, logo abaixo do desconto, para a conta do papel fechar com o total. Seguro e despesas acessórias, quando houver, saem juntos na linha \"Outras despesas\". Sem frete, o papel continua igual.", "onde": "DF-e Emitidas › impressão do documento interno e do romaneio" },
+        { "tipo": "melhoria", "o_que": "NF-e e NFC-e prontas para o fim do PIS e da COFINS: as notas emitidas a partir de 01/01/2027 saem sem os dois impostos, com os totais de PIS e COFINS zerados e o IBS/CBS calculado sem descontá-los, como pede a NT 2025.002 da Reforma. Com isso, a partir dessa data o produto sem CST de PIS/COFINS deixa de travar a nota. As notas emitidas até 31/12/2026 não mudam.", "onde": "Emissões › NF-e e NFC-e" },
+        { "tipo": "melhoria", "o_que": "A NF-e de ajuste passa a sair sem o IBS/CBS quando a SEFAZ começar a recusá-lo (26/04/2027; na homologação, 29/03/2027). Antes dessas datas ela sai como hoje.", "onde": "Emissões › NF-e (finalidade ajuste)" },
+        { "tipo": "novidade", "o_que": "Três novos leiautes de DANFE com a caixa de Informações Complementares maior, para quem escreve observação comprida (financiamento, alienação, descrição de máquina): \"DANFE observacao maior\" (o DANFE de sempre com a caixa mais alta), \"DANFE NT 2026.010 obs maior\" (o leiaute novo com a caixa mais alta) e \"DANFE NT 2026.010 obs extra\" (o leiaute novo com a caixa mais alta e mais larga, onde cabem até os 5.000 caracteres que a SEFAZ aceita). Nos três a área dos produtos da primeira folha fica menor. Sem escolher, o DANFE continua o de sempre.", "onde": "Configurações Gerais › Leiaute dos documentos › DANFE (NF-e)" },
+        { "tipo": "novidade", "o_que": "Mercado Livre pronto para a regra de 01/01/2027: a nota da venda passa a sair com o valor que o comprador pagou — o frete pago por ele (com a transportadora do Mercado Envios), os juros do parcelamento e o cupom como desconto — e o XML de todas as modalidades vai pelo novo envio do ML, que confere o valor. Quando o ML pedir uma NF-e complementar, a venda aparece como \"Falta complementar\" e no sino; emitida a complementar na tela de NF-e, ela é enviada sozinha. Antes de 01/01/2027 nada muda.", "onde": "Integrações › Mercado Livre" },
+        { "tipo": "melhoria", "o_que": "Antes de imprimir os cheques aparece a prévia do que vai sair na matricial, com a impressora e o ajuste de posição (mover colunas, linhas antes, linhas por cheque) na mesma janela: a prévia muda na hora e só o botão Imprimir manda para a impressora. Agora também dá para mover o texto para a esquerda (valor negativo).", "onde": "Financeiro › Cheques › Impressão de Cheques" },
+        { "tipo": "novidade", "o_que": "As estatísticas do Controle de Clientes mostram quantos clientes ativos e quanto em mensalidades cada responsável tem, com a parte de cada um no total.", "onde": "Financeiro › Controle de Clientes › Estatísticas" },
+        { "tipo": "novidade", "o_que": "Quadro dos clientes que já usam o SIG3: lê a lista do túnel no painel da Bossois, liga cada sistema ao cliente (um cliente pode ter vários) e mostra quantos clientes e sistemas são, com a última conexão de cada um. A lista de clientes ganhou o filtro \"Com SIG3\" e a etiqueta SIG3 no cliente.", "onde": "Financeiro › Controle de Clientes › SIG3" },
+        { "tipo": "correcao", "o_que": "O botão Voltar do cabeçalho não sai mais do sistema: na tela inicial ele fica desligado em vez de voltar para a tela \"Carregando o sistema\", e depois de sair e entrar com outro usuário não volta para as telas do usuário anterior.", "onde": "Cabeçalho do sistema (Voltar e Avançar)" },
+        { "tipo": "correcao", "o_que": "Duas pessoas importando o mesmo XML ao mesmo tempo não gravam mais a nota nem o cadastro do cliente em dobro, e o estoque não baixa duas vezes.", "onde": "Emissões › NF-e › Importar NF-e emitida" },
+        { "tipo": "correcao", "o_que": "Duas pessoas importando o mesmo CT-e ao mesmo tempo não gravam mais o conhecimento nem os cadastros do remetente e do destinatário em dobro.", "onde": "Emissões › CT-e › Importar CT-e de outro sistema" },
+        { "tipo": "novidade", "o_que": "Nota de crédito e nota de débito da Reforma Tributária recebidas de fornecedor agora são identificadas ao lançar: a tela mostra o tipo da nota, a chave referenciada e quanto de IBS/CBS ela dá de crédito ou de débito. O IBS/CBS da nota fica guardado.", "onde": "Entrada › Lançar NF-e" },
+        { "tipo": "novidade", "o_que": "O cadastro de Operações aceita a finalidade 5 (Nota de Crédito) e 6 (Nota de Débito). Uma configuração nova, ligada por padrão, faz o Lançar NF-e oferecer só as operações de finalidade correspondente à nota recebida; quem prefere ver todas desliga na configuração.", "onde": "Cadastros › Operações · Configurações" },
+        { "tipo": "correcao", "o_que": "O botão e o menu da Manifestação passam a dizer \"Ver lançamento\" para NF-e e CT-e já lançados, e o aviso de transportadora do CT-e não junta mais as palavras.", "onde": "Entrada › Manifestação" },
+        { "tipo": "melhoria", "o_que": "Atualização do componente que faz a comunicação das notas fiscais com a SEFAZ. Nada muda na tela.", "onde": "Notas fiscais" }
+      ]
+    },
+    {
       "numero": "1.3.24",
       "data": "2026-12-11",
       "mudancas": [
