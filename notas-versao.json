@@ -13,6 +13,24 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.26",
+      "data": "2026-12-21",
+      "mudancas": [
+        { "tipo": "correcao", "o_que": "Quando o servidor não consegue abrir conexão com o Sicoob (internet, firewall ou proxy), o aviso agora diz isso, em vez de mandar conferir o certificado do Portal Developers, que não tinha nada a ver com o problema.", "onde": "Caixa e Bancos › Retorno de cobrança › Direto do banco (Sicoob)" },
+        { "tipo": "melhoria", "o_que": "O boleto do documento interno sai na hora em que ele é finalizado. Antes demorava até uns 2 minutos.", "onde": "Emissão de NF-e › documento interno a prazo" },
+        { "tipo": "correcao", "o_que": "O boleto da NFS-e agora espera a prefeitura autorizar a nota, como o monitor de boletos fazia: nota recusada não fica mais com boleto valendo no banco. Quem precisar do boleto antes liga \"NFS-e: boleto sem esperar a prefeitura autorizar\" na configuração do boleto do banco.", "onde": "Boletos emitidos pelo SIG3 › NFS-e" },
+        { "tipo": "melhoria", "o_que": "O documento interno a prazo ganhou o botão Boleto (Ctrl+B), como a NF-e: dá para ver, emitir de novo e cancelar os boletos dele. Ao cancelar ou reabrir um documento interno, os boletos que o SIG3 emitiu para ele são cancelados no banco junto (antes ficavam valendo no banco).", "onde": "DF-e Emitidas › documento interno › Boleto, Cancelar e Reabrir" },
+        { "tipo": "correcao", "o_que": "O boleto de documento interno com \"informar nota fiscal\" ligado trazia o nome do cliente no lugar do número da nota. Agora traz o número do documento (ou a ordem, quando ele não tem número).", "onde": "Boletos emitidos pelo SIG3 › instruções do boleto" },
+        { "tipo": "novidade", "o_que": "A NF-e pode trazer nas observações o código de benefício fiscal (cBenef) dos produtos que têm um, como o ES200032. Cadastre um texto com a variável #CBENEF (ex.: \"Benefício fiscal: #CBENEF\") e escolha esse texto na configuração \"Texto com o código de benefício fiscal\" da NF-e. Sem a configuração, a nota sai como antes.", "onde": "Emissão de NF-e › observações (informações complementares) e DANFE" },
+        { "tipo": "novidade", "o_que": "Importação de NF-e/NFC-e de outro sistema pode gerar o financeiro das notas: com a opção ligada nas configurações da tela (vem desligada), o que foi pago a prazo vira parcela a receber pelas duplicatas do XML e o cartão vai para a operadora da tela Cartões. Os títulos saem como os das vendas do SIG3: na hora, com a geração automática ligada, ou pela tela Geração de títulos.", "onde": "DF-e Emitidas › Importar › NF-e/NFC-e de outro sistema" },
+        { "tipo": "melhoria", "o_que": "A importação de NF-e/NFC-e emitida em outro sistema agora confere tudo antes de gravar: mostra o que vai acontecer com cada XML (pronta para entrar, já existe, erro) e os avisos, e só grava quando você clica em Importar. Cada importação fica guardada no \"Registro das importações\", com o resultado de cada arquivo, e dá para baixar em planilha.", "onde": "DF-e Emitidas › Importar › NF-e/NFC-e de outro sistema" },
+        { "tipo": "melhoria", "o_que": "Na mesma importação: o produto passa a ser achado também pela referência (quando só um produto tem aquela referência), e há uma operação própria para a NF-e que não é venda, como a remessa para o depósito do Mercado Livre Full, para ela não contar como venda nem baixar o estoque. Sem escolher essa operação, a remessa entra como antes.", "onde": "DF-e Emitidas › Importar › NF-e/NFC-e de outro sistema" },
+        { "tipo": "correcao", "o_que": "O nome da empresa no topo do pedido, do documento interno, da ordem de serviço, do recibo e da proposta comercial saía cortado ao meio quando a razão social era comprida. Agora ele cabe numa linha só, com a letra um pouco menor quando precisa.", "onde": "Impressão de pedido, documento interno, OS, recibo e proposta" },
+        { "tipo": "melhoria", "o_que": "A lista de sistemas do túnel passa a ser lida com um token de leitura, no lugar do usuário e senha do painel. Depois de atualizar, informe o token uma vez na engrenagem.", "onde": "Financeiro › Controle de Clientes › Painel da Bossois" },
+        { "tipo": "melhoria", "o_que": "O quadro dos clientes com o SIG3 virou uma tabela só: quem está sem cliente tem o botão Ligar, quem já está ligado tem o botão Desligar. A porta e a data da última conexão não são mais mostradas.", "onde": "Financeiro › Controle de Clientes › Clientes com o SIG3" }
+      ]
+    },
+    {
       "numero": "1.3.25",
       "data": "2026-12-17",
       "mudancas": [
