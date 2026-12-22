@@ -13,6 +13,16 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.27",
+      "data": "2026-12-22",
+      "mudancas": [
+        { "tipo": "novidade", "o_que": "O lançamento de NF-e mostra o IBS e a CBS de cada item na aba Fiscal, com os campos editáveis, e os totais em Totais & Impostos. O que estiver na tela é gravado, e volta preenchido ao editar a nota.", "onde": "Entrada › Lançar NF-e" },
+        { "tipo": "novidade", "o_que": "O lançamento de CT-e mostra o IBS e a CBS que vieram no XML, só para consulta.", "onde": "Entrada › Lançar CT-e" },
+        { "tipo": "melhoria", "o_que": "Na lista de itens do lançamento de NF-e, os itens que ainda precisam de vínculo ganharam um ícone na primeira coluna, e o filtro por situação ficou em botões. O aviso de nota de débito/crédito aparece só na primeira etapa.", "onde": "Entrada › Lançar NF-e" },
+        { "tipo": "melhoria", "o_que": "Na prévia dos cheques dá para mudar a linha e a coluna de cada campo (valor, extenso, nome, cidade, dia, mês e ano), para acertar talões que põem o campo em outro lugar. Cada leiaute ganha um nome (ex.: o banco do talão), fica guardado no servidor e vale para todos os computadores; o Padrão continua o de sempre.", "onde": "Financeiro › Cheques › Impressão de Cheques" }
+      ]
+    },
+    {
       "numero": "1.3.26",
       "data": "2026-12-21",
       "mudancas": [
