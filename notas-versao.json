@@ -13,6 +13,17 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.28",
+      "data": "2026-12-23",
+      "mudancas": [
+        { "tipo": "melhoria", "o_que": "O Pedido de Venda agora é uma tela só, igual à da NFC-e, sem abas: cliente, vendedor, itens, detalhe do item e observações ficam todos visíveis. O pagamento abre numa janela (F2, Registrar ou Finalizar), com as parcelas em cartões, vencimento editável por parcela e aviso de quanto falta para fechar o pagamento.", "onde": "Vendas › Pedido de Venda" },
+        { "tipo": "melhoria", "o_que": "O carrinho mostra a unidade de medida do produto no lugar da matrícula, e a mensagem de estoque insuficiente passou a dizer a matrícula do produto.", "onde": "Vendas › Pedido de Venda" },
+        { "tipo": "melhoria", "o_que": "No pagamento da NFC-e as parcelas aparecem na janela, com a data de vencimento editável, como no Pedido. O carrinho e o detalhe do item também ficaram no mesmo visual do Pedido.", "onde": "Emissões › NFC-e" },
+        { "tipo": "melhoria", "o_que": "No leiaute do talão de cheque dá para não imprimir o número de ordem: desmarque Imprimir na linha da Ordem (talão que não tem lugar para ele). O Padrão continua imprimindo.", "onde": "Financeiro › Cheques › Impressão de Cheques" },
+        { "tipo": "melhoria", "o_que": "A posição do cheque passou a ser em centímetros, e a impressora recebe a posição exata e o tamanho da letra: o painel da matricial não muda mais onde o texto sai. Na prévia o cheque aparece desenhado em escala dentro do papel, e cada campo se arrasta com o mouse ou anda pelas setas. O tamanho do cheque fica no leiaute do talão; o papel (largura, distância de um cheque ao outro e onde o cheque começa) e o tamanho da letra ficam por impressora neste computador. O que não cabe aparece em vermelho, sem impedir a impressão, e há uma régua de teste para conferir a escala numa folha comum. Leiautes e ajustes salvos antes continuam valendo, na mesma posição.", "onde": "Financeiro › Cheques › Impressão de Cheques" }
+      ]
+    },
+    {
       "numero": "1.3.27",
       "data": "2026-12-22",
       "mudancas": [
