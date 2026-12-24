@@ -13,6 +13,14 @@
   ],
   "versoes": [
     {
+      "numero": "1.3.29",
+      "data": "2026-12-24",
+      "mudancas": [
+        { "tipo": "correcao", "o_que": "O cheque voltou a sair na posição certa na matricial que está no modo IBM (na LX-300 tudo saía na margem esquerda, com os campos um em cima do outro e a letra grande). A letra fica entre condensada e normal: a elite saiu, e quem tinha escolhido elite passa para condensada.", "onde": "Financeiro › Cheques › Impressão de Cheques" },
+        { "tipo": "melhoria", "o_que": "A nota avulsa (documento interno, de Operação que não emite nota) passa a sair no modelo 99, e não mais no modelo 1, que é o da NFS-e. No cadastro de Operações, a operação de saída que não emite nota vai para o modelo 99 ao desligar o Emite Nota Fiscal ou ao gravar. As notas já emitidas não mudam.", "onde": "Emissões › NF-e e NFC-e · Cadastros › Operações" }
+      ]
+    },
+    {
       "numero": "1.3.28",
       "data": "2026-12-23",
       "mudancas": [
